@@ -6167,9 +6167,9 @@ window.CAMPUSES = [
   "name": "GEMS Modern Academy",
   "short": "GMA Coimbatore",
   "city": "Coimbatore",
-  "updated": "6 Nov 2026",
+  "updated": "7 Dec 2026",
   "board": "CBSE and IB",
-  "grades": "CBSE: Playgroup to Grade 7 · IB: Playgroup to PYP 5",
+  "grades": "CBSE: Playgroup to Grade 7 · IB: Playgroup to Grade 7",
   "keyNotes": [
    "No hostel facility at any GEMS campus. Day school only."
   ],
@@ -6363,7 +6363,7 @@ window.CAMPUSES = [
    },
    {
     "grade": "Playgroup (IB)",
-    "tuition": 120000,
+    "tuition": 150000,
     "max": 40,
     "ratio": "20:1",
     "timings": "9:30 am – 1:00 pm",
@@ -6380,7 +6380,7 @@ window.CAMPUSES = [
    },
    {
     "grade": "Nursery (IB)",
-    "tuition": 120000,
+    "tuition": 150000,
     "max": 40,
     "ratio": "20:1",
     "timings": "9:30 am – 1:00 pm",
@@ -6397,7 +6397,7 @@ window.CAMPUSES = [
    },
    {
     "grade": "Junior KG (IB)",
-    "tuition": 120000,
+    "tuition": 150000,
     "max": 40,
     "ratio": "20:1",
     "timings": "9:30 am – 1:00 pm",
@@ -6414,7 +6414,7 @@ window.CAMPUSES = [
    },
    {
     "grade": "Senior KG (IB)",
-    "tuition": 120000,
+    "tuition": 150000,
     "max": 40,
     "ratio": "20:1",
     "timings": "9:30 am – 1:00 pm",
@@ -6500,6 +6500,40 @@ window.CAMPUSES = [
    {
     "grade": "Grade 5 (IB)",
     "tuition": 225000,
+    "max": 40,
+    "ratio": "40:1",
+    "timings": "8:00 am – 3:00 pm",
+    "ex": {
+     "Uniform": {
+      "cell": "8,000",
+      "max": 8000
+     },
+     "Books": {
+      "cell": "8,000",
+      "max": 8000
+     }
+    }
+   },
+   {
+    "grade": "Grade 6 (IB)",
+    "tuition": 250000,
+    "max": 40,
+    "ratio": "40:1",
+    "timings": "8:00 am – 3:00 pm",
+    "ex": {
+     "Uniform": {
+      "cell": "8,000",
+      "max": 8000
+     },
+     "Books": {
+      "cell": "8,000",
+      "max": 8000
+     }
+    }
+   },
+   {
+    "grade": "Grade 7 (IB)",
+    "tuition": 250000,
     "max": 40,
     "ratio": "40:1",
     "timings": "8:00 am – 3:00 pm",
