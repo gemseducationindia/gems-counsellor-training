@@ -2435,12 +2435,13 @@ window.CAMPUSES = [
   "name": "GEMS Millennium School",
   "short": "GMS Kochi",
   "city": "Kochi",
-  "updated": "24 Nov 2026",
+  "updated": "14 Dec 2026",
   "board": "CBSE",
   "grades": "Nursery to Grade 7",
   "keyNotes": [
    "No hostel facility at any GEMS campus. Day school only.",
-   "Book and uniform samples are available at school for parents to see."
+   "Book and uniform samples are available at school for parents to see.",
+   "Uniforms and books are sold by a third-party vendor."
   ],
   "feeRows": [
    {
@@ -2456,12 +2457,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,165",
+      "max": 1165
      },
      "Books": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "2,815",
+      "max": 2815
      }
     }
    },
@@ -2478,12 +2479,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,165",
+      "max": 1165
      },
      "Books": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "3,810",
+      "max": 3810
      }
     }
    },
@@ -2500,12 +2501,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,165",
+      "max": 1165
      },
      "Books": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "4,140",
+      "max": 4140
      }
     }
    },
@@ -2522,12 +2523,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,697",
+      "max": 1697
      },
      "Books": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "8,374",
+      "max": 8374
      }
     }
    },
@@ -2544,12 +2545,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,697",
+      "max": 1697
      },
      "Books": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "9,160",
+      "max": 9160
      }
     }
    },
@@ -2566,12 +2567,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,697",
+      "max": 1697
      },
      "Books": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "6,930",
+      "max": 6930
      }
     }
    },
@@ -2588,12 +2589,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,697",
+      "max": 1697
      },
      "Books": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "7,249",
+      "max": 7249
      }
     }
    },
@@ -2610,12 +2611,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,697",
+      "max": 1697
      },
      "Books": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "8,283",
+      "max": 8283
      }
     }
    },
@@ -2630,14 +2631,6 @@ window.CAMPUSES = [
      "Registration fee (one time)": {
       "cell": "10,000",
       "max": 10000
-     },
-     "Uniform": {
-      "cell": "8,000",
-      "max": 8000
-     },
-     "Books": {
-      "cell": "8,000",
-      "max": 8000
      }
     }
    },
@@ -2652,14 +2645,6 @@ window.CAMPUSES = [
      "Registration fee (one time)": {
       "cell": "10,000",
       "max": 10000
-     },
-     "Uniform": {
-      "cell": "8,000",
-      "max": 8000
-     },
-     "Books": {
-      "cell": "8,000",
-      "max": 8000
      }
     }
    }
@@ -2848,7 +2833,7 @@ window.CAMPUSES = [
      "route": "1",
      "dist": "26 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "6:45 am",
      "drop": "4:45 pm",
      "ride": "90 min"
@@ -2860,7 +2845,7 @@ window.CAMPUSES = [
      "route": "2",
      "dist": "28 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "6:55 am",
      "drop": "4:30 pm",
      "ride": "90 min"
@@ -2872,7 +2857,7 @@ window.CAMPUSES = [
      "route": "3",
      "dist": "40 km",
      "slab": "Above 30 km",
-     "fee": 100800,
+     "fee": 105900,
      "pick": "6:35 am",
      "drop": "5:00 pm",
      "ride": "120 min"
@@ -2884,7 +2869,7 @@ window.CAMPUSES = [
      "route": "4",
      "dist": "25 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "6:45 am",
      "drop": "4:30 pm",
      "ride": "90 min"
@@ -2896,7 +2881,7 @@ window.CAMPUSES = [
      "route": "5",
      "dist": "14 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "6:50 am",
      "drop": "4:30 pm",
      "ride": "90 min"
@@ -2908,7 +2893,7 @@ window.CAMPUSES = [
      "route": "6",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "6:55 am",
      "drop": "4:20 pm",
      "ride": "90 min"
@@ -2920,7 +2905,7 @@ window.CAMPUSES = [
      "route": "7",
      "dist": "17 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "7:00 am",
      "drop": "4:30 pm",
      "ride": "75 min"
@@ -2932,7 +2917,7 @@ window.CAMPUSES = [
      "route": "8",
      "dist": "23 km",
      "slab": "20.1 – 30 km",
-     "fee": 90000,
+     "fee": 95600,
      "pick": "6:40 am",
      "drop": "4:35 pm",
      "ride": "90 min"
@@ -2944,7 +2929,7 @@ window.CAMPUSES = [
      "route": "9",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:40 pm",
      "ride": "75 min"
@@ -2956,7 +2941,7 @@ window.CAMPUSES = [
      "route": "10",
      "dist": "19 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "6:50 am",
      "drop": "4:55 pm",
      "ride": "90 min"
@@ -2968,7 +2953,7 @@ window.CAMPUSES = [
      "route": "11",
      "dist": "11 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:30 pm",
      "ride": "75 min"
@@ -2980,7 +2965,7 @@ window.CAMPUSES = [
      "route": "12",
      "dist": "25 km",
      "slab": "20.1 – 30 km",
-     "fee": 90000,
+     "fee": 95600,
      "pick": "6:40 am",
      "drop": "4:40 pm",
      "ride": "120 min"
@@ -2992,7 +2977,7 @@ window.CAMPUSES = [
      "route": "14",
      "dist": "23 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "6:50 am",
      "drop": "4:40 pm",
      "ride": "90 min"
@@ -3004,7 +2989,7 @@ window.CAMPUSES = [
      "route": "15",
      "dist": "4 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:45 am",
      "drop": "3:30 pm",
      "ride": "30 min"
@@ -3016,7 +3001,7 @@ window.CAMPUSES = [
      "route": "16",
      "dist": "19 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "7:00 am",
      "drop": "4:30 pm",
      "ride": "60 min"
@@ -3028,7 +3013,7 @@ window.CAMPUSES = [
      "route": "17",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:15 pm",
      "ride": "60 min"
@@ -3040,7 +3025,7 @@ window.CAMPUSES = [
      "route": "18",
      "dist": "5 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:35 am",
      "drop": "3:30 pm",
      "ride": "45 min"
@@ -3052,7 +3037,7 @@ window.CAMPUSES = [
      "route": "19",
      "dist": "18 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "6:15 am",
      "drop": "4:35 pm",
      "ride": "120 min"
@@ -3064,7 +3049,7 @@ window.CAMPUSES = [
      "route": "20",
      "dist": "8 km",
      "slab": "5.1 – 10 km",
-     "fee": 61300,
+     "fee": 64400,
      "pick": "7:20 am",
      "drop": "3:40 pm",
      "ride": "50 min"
@@ -3076,7 +3061,7 @@ window.CAMPUSES = [
      "route": "21",
      "dist": "17 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "6:50 am",
      "drop": "4:25 pm",
      "ride": "90 min"
@@ -3088,7 +3073,7 @@ window.CAMPUSES = [
      "route": "22",
      "dist": "14 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:25 pm",
      "ride": "60 min"
@@ -3100,7 +3085,7 @@ window.CAMPUSES = [
      "route": "23",
      "dist": "5 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:35 am",
      "drop": "3:40 pm",
      "ride": "45 min"
@@ -3112,7 +3097,7 @@ window.CAMPUSES = [
      "route": "24",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 88700,
      "pick": "6:55 am",
      "drop": "4:20 pm",
      "ride": "90 min"
@@ -3124,7 +3109,7 @@ window.CAMPUSES = [
      "route": "25",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "6:55 am",
      "drop": "4:30 pm",
      "ride": "90 min"
@@ -3136,7 +3121,7 @@ window.CAMPUSES = [
      "route": "26",
      "dist": "17 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "7:00 am",
      "drop": "4:20 pm",
      "ride": "70 min"
@@ -3148,7 +3133,7 @@ window.CAMPUSES = [
      "route": "27",
      "dist": "18 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "6:50 am",
      "drop": "4:20 pm",
      "ride": "90 min"
@@ -3160,7 +3145,7 @@ window.CAMPUSES = [
      "route": "28",
      "dist": "14 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:20 pm",
      "ride": "70 min"
@@ -3172,7 +3157,7 @@ window.CAMPUSES = [
      "route": "29",
      "dist": "5 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:40 am",
      "drop": "3:30 pm",
      "ride": "35 min"
@@ -3184,7 +3169,7 @@ window.CAMPUSES = [
      "route": "30",
      "dist": "17 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "6:50 am",
      "drop": "4:30 pm",
      "ride": "90 min"
@@ -3196,7 +3181,7 @@ window.CAMPUSES = [
      "route": "31",
      "dist": "17 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "7:00 am",
      "drop": "4:10 pm",
      "ride": "70 min"
@@ -3208,7 +3193,7 @@ window.CAMPUSES = [
      "route": "32",
      "dist": "5 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:40 am",
      "drop": "3:30 pm",
      "ride": "35 min"
@@ -3220,7 +3205,7 @@ window.CAMPUSES = [
      "route": "33",
      "dist": "18 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "7:00 am",
      "drop": "4:30 pm",
      "ride": "70 min"
@@ -3232,7 +3217,7 @@ window.CAMPUSES = [
      "route": "34",
      "dist": "4 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:40 am",
      "drop": "3:20 pm",
      "ride": "30 min"
@@ -3244,7 +3229,7 @@ window.CAMPUSES = [
      "route": "35",
      "dist": "27 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "6:15 am",
      "drop": "4:35 pm",
      "ride": "90 min"
@@ -3256,7 +3241,7 @@ window.CAMPUSES = [
      "route": "36",
      "dist": "24 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "7:00 am",
      "drop": "4:25 pm",
      "ride": "70 min"
@@ -3268,7 +3253,7 @@ window.CAMPUSES = [
      "route": "37",
      "dist": "8 km",
      "slab": "5.1 – 10 km",
-     "fee": 61300,
+     "fee": 64400,
      "pick": "7:30 am",
      "drop": "4:40 pm",
      "ride": "30 min"
@@ -3280,7 +3265,7 @@ window.CAMPUSES = [
      "route": "38",
      "dist": "9 km",
      "slab": "5.1 – 10 km",
-     "fee": 61300,
+     "fee": 64400,
      "pick": "7:20 am",
      "drop": "4:00 pm",
      "ride": "31 min"
@@ -3292,7 +3277,7 @@ window.CAMPUSES = [
      "route": "39",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:05 am",
      "drop": "4:20 pm",
      "ride": "40 min"
@@ -3304,7 +3289,7 @@ window.CAMPUSES = [
      "route": "40",
      "dist": "5 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:25 am",
      "drop": "3:50 pm",
      "ride": "30 min"
@@ -3316,7 +3301,7 @@ window.CAMPUSES = [
      "route": "41",
      "dist": "3 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:40 am",
      "drop": "3:25 pm",
      "ride": "30 min"
@@ -3328,7 +3313,7 @@ window.CAMPUSES = [
      "route": "42",
      "dist": "12 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:25 pm",
      "ride": "60 min"
@@ -3340,13 +3325,35 @@ window.CAMPUSES = [
      "route": "43",
      "dist": "12 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:10 am",
      "drop": "4:05 pm",
      "ride": "60 min"
     }
    ]
-  }
+  },
+  "otherFees": [
+   [
+    "Refundable security deposit (one time)",
+    "25,000"
+   ],
+   [
+    "Transport security deposit (one time, refundable)",
+    "5,000"
+   ],
+   [
+    "Additional fees: Nursery 1–3 / Class 1–7",
+    "6,000 / 15,000"
+   ],
+   [
+    "Learning kit: Nursery 1–3 / Class 1–7",
+    "1,600 / 1,900"
+   ],
+   [
+    "Daycare (Nursery – Grade 5): 12:30–3 / 3–4 / 3–5 / 3–6 pm",
+    "Free / 1,000 / 2,000 / 3,000 a month"
+   ]
+  ]
  },
  {
   "slug": "varanasi",
@@ -5027,15 +5034,16 @@ window.CAMPUSES = [
   "name": "GEMS Modern Academy",
   "short": "GMA Kochi",
   "city": "Kochi",
-  "updated": "23 Nov 2026",
+  "updated": "14 Dec 2026",
   "board": "IB and Cambridge",
-  "grades": "Nursery to Grade 12",
+  "grades": "Pre EY to Grade 12",
   "keyNotes": [
-   "No hostel facility at any GEMS campus. Day school only."
+   "No hostel facility at any GEMS campus. Day school only.",
+   "Uniforms are bought from the school's official uniform partner; text books and note books from the authorised vendor."
   ],
   "feeRows": [
    {
-    "grade": "Nursery (IB)",
+    "grade": "Pre EY (IB)",
     "max": 20,
     "ratio": "15:1",
     "timings": "8:30 am – 12:30 pm",
@@ -5047,13 +5055,17 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,240",
+      "max": 1240
+     },
+     "Books": {
+      "cell": "No books",
+      "max": null
      }
     }
    },
    {
-    "grade": "Junior KG (IB)",
+    "grade": "EYP 1 (IB)",
     "max": 18,
     "ratio": "15:1",
     "timings": "8:30 am – 12:30 pm",
@@ -5065,13 +5077,17 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,240",
+      "max": 1240
+     },
+     "Books": {
+      "cell": "630",
+      "max": 630
      }
     }
    },
    {
-    "grade": "Senior KG (IB)",
+    "grade": "EYP 2 (IB)",
     "max": 25,
     "ratio": "15:1",
     "timings": "8:30 am – 12:30 pm",
@@ -5083,8 +5099,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,240",
+      "max": 1240
+     },
+     "Books": {
+      "cell": "630",
+      "max": 630
      }
     }
    },
@@ -5101,8 +5121,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,540",
+      "max": 1540
+     },
+     "Books": {
+      "cell": "1,553",
+      "max": 1553
      }
     }
    },
@@ -5119,8 +5143,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,540",
+      "max": 1540
+     },
+     "Books": {
+      "cell": "1,840",
+      "max": 1840
      }
     }
    },
@@ -5137,8 +5165,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,540",
+      "max": 1540
+     },
+     "Books": {
+      "cell": "1,849",
+      "max": 1849
      }
     }
    },
@@ -5155,8 +5187,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,540",
+      "max": 1540
+     },
+     "Books": {
+      "cell": "1,949",
+      "max": 1949
      }
     }
    },
@@ -5173,8 +5209,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "1,540",
+      "max": 1540
+     },
+     "Books": {
+      "cell": "2,036",
+      "max": 2036
      }
     }
    },
@@ -5191,8 +5231,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "2,030",
+      "max": 2030
+     },
+     "Books": {
+      "cell": "Direct purchase",
+      "max": null
      }
     }
    },
@@ -5209,8 +5253,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "2,030",
+      "max": 2030
+     },
+     "Books": {
+      "cell": "Direct purchase",
+      "max": null
      }
     }
    },
@@ -5227,8 +5275,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "2,030",
+      "max": 2030
+     },
+     "Books": {
+      "cell": "Direct purchase",
+      "max": null
      }
     }
    },
@@ -5245,8 +5297,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "2,030",
+      "max": 2030
+     },
+     "Books": {
+      "cell": "Direct purchase",
+      "max": null
      }
     }
    },
@@ -5262,12 +5318,12 @@ window.CAMPUSES = [
       "cell": "10,000",
       "max": 10000
      },
-     "Uniform": {
-      "cell": "8,000",
-      "max": 8000
-     },
      "IB examination fee": {
       "cell": "At actuals",
+      "max": null
+     },
+     "Books": {
+      "cell": "Direct purchase",
       "max": null
      }
     }
@@ -5285,8 +5341,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "2,030",
+      "max": 2030
+     },
+     "Books": {
+      "cell": "23,142",
+      "max": 23142
      }
     }
    },
@@ -5303,8 +5363,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "2,030",
+      "max": 2030
+     },
+     "Books": {
+      "cell": "23,292",
+      "max": 23292
      }
     }
    },
@@ -5321,12 +5385,16 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "2,030",
+      "max": 2030
      },
      "Cambridge examination fee": {
       "cell": "At actuals",
       "max": null
+     },
+     "Books": {
+      "cell": "18,184",
+      "max": 18184
      }
     }
    },
@@ -5343,8 +5411,12 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "2,030",
+      "max": 2030
+     },
+     "Books": {
+      "cell": "55,385",
+      "max": 55385
      }
     }
    },
@@ -5361,11 +5433,11 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "2,030",
+      "max": 2030
      },
      "Cambridge examination fee": {
-      "cell": "At actuals",
+      "cell": "1,12,000 (approx., at actuals)",
       "max": null
      }
     }
@@ -5383,12 +5455,16 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "6,855",
+      "max": 6855
      },
      "Cambridge examination fee": {
-      "cell": "At actuals",
+      "cell": "62,000 (approx., at actuals)",
       "max": null
+     },
+     "Books": {
+      "cell": "77,028",
+      "max": 77028
      }
     }
    },
@@ -5405,11 +5481,11 @@ window.CAMPUSES = [
       "max": 10000
      },
      "Uniform": {
-      "cell": "8,000",
-      "max": 8000
+      "cell": "6,855",
+      "max": 6855
      },
      "Cambridge examination fee": {
-      "cell": "At actuals",
+      "cell": "77,500 (approx., at actuals)",
       "max": null
      }
     }
@@ -5636,15 +5712,15 @@ window.CAMPUSES = [
    ],
    [
     "Chess",
-    "Individual Coach - Mr.Ummer"
+    "Individual Coach"
    ],
    [
     "Table Tennis",
-    "Individual Coach - Mr.Rajesh"
+    "Individual Coach"
    ],
    [
     "Skating",
-    "Individual Coach - Mr.Anil"
+    "Individual Coach"
    ]
   ],
   "routes": {
@@ -5660,7 +5736,7 @@ window.CAMPUSES = [
      "route": "1",
      "dist": "26 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "6:45 am",
      "drop": "4:45 pm",
      "ride": "90 min"
@@ -5672,7 +5748,7 @@ window.CAMPUSES = [
      "route": "2",
      "dist": "28 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "6:55 am",
      "drop": "4:30 pm",
      "ride": "90 min"
@@ -5684,7 +5760,7 @@ window.CAMPUSES = [
      "route": "3",
      "dist": "40 km",
      "slab": "Above 30 km",
-     "fee": 100800,
+     "fee": 105900,
      "pick": "6:35 am",
      "drop": "5:00 pm",
      "ride": "120 min"
@@ -5696,7 +5772,7 @@ window.CAMPUSES = [
      "route": "4",
      "dist": "25 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "6:45 am",
      "drop": "4:30 pm",
      "ride": "90 min"
@@ -5708,7 +5784,7 @@ window.CAMPUSES = [
      "route": "5",
      "dist": "14 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "6:50 am",
      "drop": "4:30 pm",
      "ride": "90 min"
@@ -5720,7 +5796,7 @@ window.CAMPUSES = [
      "route": "6",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "6:55 am",
      "drop": "4:20 pm",
      "ride": "90 min"
@@ -5732,7 +5808,7 @@ window.CAMPUSES = [
      "route": "7",
      "dist": "17 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "7:00 am",
      "drop": "4:30 pm",
      "ride": "75 min"
@@ -5744,7 +5820,7 @@ window.CAMPUSES = [
      "route": "8",
      "dist": "23 km",
      "slab": "20.1 – 30 km",
-     "fee": 90000,
+     "fee": 95600,
      "pick": "6:40 am",
      "drop": "4:35 pm",
      "ride": "90 min"
@@ -5756,7 +5832,7 @@ window.CAMPUSES = [
      "route": "9",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:40 pm",
      "ride": "75 min"
@@ -5768,7 +5844,7 @@ window.CAMPUSES = [
      "route": "10",
      "dist": "19 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "6:50 am",
      "drop": "4:55 pm",
      "ride": "90 min"
@@ -5780,7 +5856,7 @@ window.CAMPUSES = [
      "route": "11",
      "dist": "11 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:30 pm",
      "ride": "75 min"
@@ -5792,7 +5868,7 @@ window.CAMPUSES = [
      "route": "12",
      "dist": "25 km",
      "slab": "20.1 – 30 km",
-     "fee": 90000,
+     "fee": 95600,
      "pick": "6:40 am",
      "drop": "4:40 pm",
      "ride": "120 min"
@@ -5804,7 +5880,7 @@ window.CAMPUSES = [
      "route": "14",
      "dist": "23 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "6:50 am",
      "drop": "4:40 pm",
      "ride": "90 min"
@@ -5816,7 +5892,7 @@ window.CAMPUSES = [
      "route": "15",
      "dist": "4 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:45 am",
      "drop": "3:30 pm",
      "ride": "30 min"
@@ -5828,7 +5904,7 @@ window.CAMPUSES = [
      "route": "16",
      "dist": "19 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "7:00 am",
      "drop": "4:30 pm",
      "ride": "60 min"
@@ -5840,7 +5916,7 @@ window.CAMPUSES = [
      "route": "17",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:15 pm",
      "ride": "60 min"
@@ -5852,7 +5928,7 @@ window.CAMPUSES = [
      "route": "18",
      "dist": "5 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:35 am",
      "drop": "3:30 pm",
      "ride": "45 min"
@@ -5864,7 +5940,7 @@ window.CAMPUSES = [
      "route": "19",
      "dist": "18 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "6:15 am",
      "drop": "4:35 pm",
      "ride": "120 min"
@@ -5876,7 +5952,7 @@ window.CAMPUSES = [
      "route": "20",
      "dist": "8 km",
      "slab": "5.1 – 10 km",
-     "fee": 61300,
+     "fee": 64400,
      "pick": "7:20 am",
      "drop": "3:40 pm",
      "ride": "50 min"
@@ -5888,7 +5964,7 @@ window.CAMPUSES = [
      "route": "21",
      "dist": "17 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "6:50 am",
      "drop": "4:25 pm",
      "ride": "90 min"
@@ -5900,7 +5976,7 @@ window.CAMPUSES = [
      "route": "22",
      "dist": "14 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:25 pm",
      "ride": "60 min"
@@ -5912,7 +5988,7 @@ window.CAMPUSES = [
      "route": "23",
      "dist": "5 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:35 am",
      "drop": "3:40 pm",
      "ride": "45 min"
@@ -5924,7 +6000,7 @@ window.CAMPUSES = [
      "route": "24",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 88700,
      "pick": "6:55 am",
      "drop": "4:20 pm",
      "ride": "90 min"
@@ -5936,7 +6012,7 @@ window.CAMPUSES = [
      "route": "25",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "6:55 am",
      "drop": "4:30 pm",
      "ride": "90 min"
@@ -5948,7 +6024,7 @@ window.CAMPUSES = [
      "route": "26",
      "dist": "17 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "7:00 am",
      "drop": "4:20 pm",
      "ride": "70 min"
@@ -5960,7 +6036,7 @@ window.CAMPUSES = [
      "route": "27",
      "dist": "18 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "6:50 am",
      "drop": "4:20 pm",
      "ride": "90 min"
@@ -5972,7 +6048,7 @@ window.CAMPUSES = [
      "route": "28",
      "dist": "14 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:20 pm",
      "ride": "70 min"
@@ -5984,7 +6060,7 @@ window.CAMPUSES = [
      "route": "29",
      "dist": "5 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:40 am",
      "drop": "3:30 pm",
      "ride": "35 min"
@@ -5996,7 +6072,7 @@ window.CAMPUSES = [
      "route": "30",
      "dist": "17 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "6:50 am",
      "drop": "4:30 pm",
      "ride": "90 min"
@@ -6008,7 +6084,7 @@ window.CAMPUSES = [
      "route": "31",
      "dist": "17 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "7:00 am",
      "drop": "4:10 pm",
      "ride": "70 min"
@@ -6020,7 +6096,7 @@ window.CAMPUSES = [
      "route": "32",
      "dist": "5 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:40 am",
      "drop": "3:30 pm",
      "ride": "35 min"
@@ -6032,7 +6108,7 @@ window.CAMPUSES = [
      "route": "33",
      "dist": "18 km",
      "slab": "15.1 – 20 km",
-     "fee": 84400,
+     "fee": 88700,
      "pick": "7:00 am",
      "drop": "4:30 pm",
      "ride": "70 min"
@@ -6044,7 +6120,7 @@ window.CAMPUSES = [
      "route": "34",
      "dist": "4 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:40 am",
      "drop": "3:20 pm",
      "ride": "30 min"
@@ -6056,7 +6132,7 @@ window.CAMPUSES = [
      "route": "35",
      "dist": "27 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "6:15 am",
      "drop": "4:35 pm",
      "ride": "90 min"
@@ -6068,7 +6144,7 @@ window.CAMPUSES = [
      "route": "36",
      "dist": "24 km",
      "slab": "20.1 – 30 km",
-     "fee": 91000,
+     "fee": 95600,
      "pick": "7:00 am",
      "drop": "4:25 pm",
      "ride": "70 min"
@@ -6080,7 +6156,7 @@ window.CAMPUSES = [
      "route": "37",
      "dist": "8 km",
      "slab": "5.1 – 10 km",
-     "fee": 61300,
+     "fee": 64400,
      "pick": "7:30 am",
      "drop": "4:40 pm",
      "ride": "30 min"
@@ -6092,7 +6168,7 @@ window.CAMPUSES = [
      "route": "38",
      "dist": "9 km",
      "slab": "5.1 – 10 km",
-     "fee": 61300,
+     "fee": 64400,
      "pick": "7:20 am",
      "drop": "4:00 pm",
      "ride": "31 min"
@@ -6104,7 +6180,7 @@ window.CAMPUSES = [
      "route": "39",
      "dist": "15 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:05 am",
      "drop": "4:20 pm",
      "ride": "40 min"
@@ -6116,7 +6192,7 @@ window.CAMPUSES = [
      "route": "40",
      "dist": "5 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:25 am",
      "drop": "3:50 pm",
      "ride": "30 min"
@@ -6128,7 +6204,7 @@ window.CAMPUSES = [
      "route": "41",
      "dist": "3 km",
      "slab": "0 – 5 km",
-     "fee": 53700,
+     "fee": 45900,
      "pick": "7:40 am",
      "drop": "3:25 pm",
      "ride": "30 min"
@@ -6140,7 +6216,7 @@ window.CAMPUSES = [
      "route": "42",
      "dist": "12 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:00 am",
      "drop": "4:25 pm",
      "ride": "60 min"
@@ -6152,13 +6228,63 @@ window.CAMPUSES = [
      "route": "43",
      "dist": "12 km",
      "slab": "10.1 – 15 km",
-     "fee": 76200,
+     "fee": 80100,
      "pick": "7:10 am",
      "drop": "4:05 pm",
      "ride": "60 min"
     }
    ]
-  }
+  },
+  "otherFees": [
+   [
+    "Refundable security deposit (one time)",
+    "25,000"
+   ],
+   [
+    "Transport security deposit (one time, refundable)",
+    "5,000"
+   ],
+   [
+    "ID card",
+    "450"
+   ],
+   [
+    "Calendar + class photo (Pre EY)",
+    "900"
+   ],
+   [
+    "Calendar + class photo + year book (EYP 1 – Grade 12)",
+    "1,900"
+   ],
+   [
+    "Stationery: Pre EY / EYP 1 / EYP 2 – Grade 3 / Grade 4–5",
+    "4,000 / 4,500 / 5,000 / 5,500"
+   ],
+   [
+    "Stationery: Grade 6 and above",
+    "Direct purchase"
+   ],
+   [
+    "Learning resources: Grade 1–5 (IB PYP) / Grade 6–8 (IB MYP) / Grade 6–8 (Cambridge)",
+    "4,000 / 3,000 / 2,500"
+   ],
+   [
+    "Asset exam (PYP & Cambridge Gr 3–7, MYP Gr 6–8)",
+    "1,850"
+   ],
+   [
+    "Board exams (Checkpoint, IGCSE, AS/A Level, MYP e-assessment)",
+    "At actuals"
+   ],
+   [
+    "Annual Day cultural activity (Pre EY – Grade 9)",
+    "3,000"
+   ],
+   [
+    "Daycare (Pre EY – Grade 5): 12:30–3 / 3–4 / 3–5 / 3–6 pm",
+    "Free / 1,000 / 2,000 / 3,000 a month"
+   ]
+  ]
  },
  {
   "slug": "coimbatore",
